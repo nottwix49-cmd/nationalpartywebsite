@@ -1,0 +1,8 @@
+{
+  "name": "national-party-westbridge",
+  "private": true,
+  "description": "Static site; Supabase client is loaded via ESM in the browser (see supabaseClient.js). npm dependency is for local tooling and version pinning.",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
